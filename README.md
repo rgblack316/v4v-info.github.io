@@ -22,3 +22,17 @@ For now, anyone can edit the doc. If that doesn't work we'll have to restrict ac
 Live at [Value4Value.info](https://Value4Value.info/)
 
 Born out of [podcastindex.social](https://podcastindex.social/) and the [podcast namespace](https://github.com/Podcastindex-org/podcast-namespace/discussions). Now expanding beyond podcasting.
+
+---
+
+### 🚀 Deploying (Cloudflare Pages)
+
+| Setting | Value |
+|---|---|
+| Production branch | `master` |
+| Framework preset | Jekyll |
+| Build command | `bundle exec jekyll build` |
+| Build output directory | `_site` |
+| Environment variable | `JEKYLL_ENV=production` |
+
+Ruby version comes from `.ruby-version`. Optional: set `NETLIFY_GOOGLE_ANALYTICS_ID` to enable Google Analytics. Custom domains are set in the Pages dashboard (no `CNAME` file needed).
